@@ -1,0 +1,30 @@
+version: 1
+language: auto
+
+rules:
+  - name: "Full Workspace Review"
+    applies_to: ["*"]
+    reviewers: ["CodeRabbit"]
+    triggers:
+      - pull_request
+      - push
+    options:
+      severity: high
+      suggest_fixes: true
+      explain_decisions: true
+
+ignore:
+  - "node_modules/"
+  - "build/"
+  - "dist/"
+  - ".dart_tool/"
+  - "ios/"
+  - "android/"
+
+labels:
+  flutter:
+    paths: ["call_tracker/**"]
+  admin_panel:
+    paths: ["call_tracker_admin_panel/**"]
+  backend:
+    paths: ["call_tracker_backend/**"]
