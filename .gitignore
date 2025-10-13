@@ -1,0 +1,21 @@
+# Node.js
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+ios/
+android/build/
+pubspec.lock
+
+# OS files
+Thumbs.db
+.DS_Store
+.history
